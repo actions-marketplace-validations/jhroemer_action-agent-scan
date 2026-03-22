@@ -1,3 +1,7 @@
+# Deprecated
+
+Use [this](https://github.com/MatteoGabriele/agentscan-action) instead.
+
 # action-agent-scan
 
 > A GitHub action that helps detecting if a contributor is an AI agent.
